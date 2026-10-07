@@ -1,9 +1,7 @@
 | NAME | SRN | ROLL NO | EMAIL ID | CONTACT INFORMATION |
 |------|-----|---------|----------|---------------------|
-| Anusha Akkeri | 01FE26BEC045 | 1602 | 01fe26bec045@kletech.ac.in | 9591043624 |
-|Aditya Belgaumkar| 01FE26BEC098 | 1669 | 01fe26bec098@kletech.ac.in | 8431354603 |
-| Shrikar Nadgir| 01FE26BEC183 | 1648 | 01fe26bec183@kletech.ac.in | 9986685740 |
-| Samana Jorapur | 01FE26BEC184 | 1649 | 01fe26bec184@kletech.ac.in | 8431348257 |
-| Lekhan G E |01FE26BEC162 |  1639 |
-01fe26bec162@kletech.ac.in |
-8971171548 |
+| Sahana Govinakoppa | 01FE26BEC103 | 1630 | 01fe26bec103@kletech.ac.in | 8618896753 |
+|Sonal Nayyar| 01FE26BEC187 | 1652 | 01fe26bec187@kletech.ac.in | 8095426668 |
+| MN Jeevan| 01FE26BEC171 | 1643 | 01fe26bec171@kletech.ac.in | 9380511154 |
+| Parth Satyanaik | 01FE26BEC096 | 1667 | 01fe26bec096@kletech.ac.in | 812338822 |
+| Atharv Kore |01FE26BEC068|  1621 |01fe26bec068@kletech.ac.in |9036052708 |
